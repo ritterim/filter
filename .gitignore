@@ -207,3 +207,16 @@ FakesAssemblies/
 # JetBrains Rider
 .idea/
 
+
+# macOS
+.DS_Store
+
+# VS Code personal settings
+.vscode/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
